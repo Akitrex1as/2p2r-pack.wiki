@@ -15,4 +15,4 @@
 
 Ракети, джетпак, руїни й виправлення чужих модів – це код мода. Вони в репозиторії [2p2rcompat](https://github.com/Akitrex1as/2p2rcompat), у нього [своя вікі](https://github.com/Akitrex1as/2p2rcompat/wiki).
 
-Збірка відкрита під ліцензією [MIT](https://github.com/Akitrex1as/2p2r-pack/blob/main/LICENSE): її можна змінювати й використовувати у своїх проектах, зберігши ім'я автора. На моди й чужі картинки вона не діє, дивись [CREDITS](https://github.com/Akitrex1as/2p2r-pack/blob/main/CREDITS.md).
+Збірка відкрита під ліцензією [MIT](https://github.com/Akitrex1as/2p2r-pack/blob/main/LICENSE): її можна змінювати й використовувати у своїх проєктах, зберігши ім'я автора. На моди й чужі картинки вона не діє, дивись [CREDITS](https://github.com/Akitrex1as/2p2r-pack/blob/main/CREDITS.md).
