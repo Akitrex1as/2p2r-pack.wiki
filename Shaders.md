@@ -1,10 +1,25 @@
-**Shaders don't work in the normal 2P2R pack yet.** Its renderer, Nothirium, can't run them. They do work in a test copy with a different renderer, [Demonica](https://github.com/ndellagrotte/Demonica). Moving the whole pack to it has not been decided yet.
+The pack comes in two editions with the same content:
 
-OptiFine is not an option: the game crashes with it.
+- **standard**: the Nothirium renderer, no shaders. This is what the 2P2R archive installs.
+- **shaders**: the [Demonica](https://github.com/ndellagrotte/Demonica) renderer and the **Complementary Reimagined r5.10.1** shader pack.
 
-## What works in the test copy
+Both play on the same server. OptiFine is not an option: the game crashes with it.
 
-Tested in single-player with Demonica 0.9.1, **Complementary Reimagined r5.10.1** and an RTX 3050.
+## Switch to the shaders edition
+
+You need a graphics card with **OpenGL 3.3**. On a laptop with two graphics cards, choose the faster one for `javaw.exe` in the Windows graphics settings.
+
+1. In Prism Launcher select 2P2R and click **Edit** → **Settings** → **Custom commands**.
+2. At the end of the **Pre-launch command** change `pack.toml` to `pack-shaders.toml`:
+   ```
+   "$INST_JAVA" -Xss16m -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/Akitrex1as/2p2r-pack/main/pack-shaders.toml
+   ```
+3. Start the game. The update window swaps the renderer and downloads the shader pack.
+4. In the game press **P** to turn shaders on. **Shift+P** opens the list of shader packs.
+
+To go back, change `pack-shaders.toml` to `pack.toml` again. After every switch shaders start turned off.
+
+## What you get
 
 - **Skies and light:** worlds without air have a black sky. Venus, Titan and Proxima b keep their own sky colours. On Mars, Phobos and Deimos keep theirs.
 - **Clouds:** volumetric, different on each planet.
@@ -13,25 +28,11 @@ Tested in single-player with Demonica 0.9.1, **Complementary Reimagined r5.10.1*
 
 2P2Rcompat does this by making an adapted copy of the shader pack on your computer. The original file is not changed. Other shader packs get no such changes, and neither do other versions of Complementary Reimagined.
 
-## Try it yourself
-
-Do this only in a copy of the instance. The copy no longer updates itself, so it may stop matching the server: use it for single-player.
-
-1. In Prism Launcher copy the 2P2R instance. In the copy turn off the pre-launch command: edit the instance → **Settings** → **Custom commands**. Otherwise the pack brings the old renderer back.
-2. In the copy's `minecraft/mods` delete Nothirium, Naughthirium, RenderLib and EntityCulling.
-3. Put [Demonica 0.9.1](https://github.com/ndellagrotte/Demonica/releases) there.
-4. Replace `2P2Rcompat-1.0.0.jar` with a build from 20 December 2026 or newer. [Build it](https://github.com/Akitrex1as/2p2rcompat#build), or take it from the latest run in [Actions](https://github.com/Akitrex1as/2p2rcompat/actions) → **Artifacts** (you need to be signed in to GitHub).
-5. In `config/Universal Tweaks - Bugfixes.cfg` set `B:"Frustum Culling"=false`.
-6. Put the Complementary Reimagined r5.10.1 archive, still zipped, into `minecraft/shaderpacks`.
-7. Start the game and choose it in the video settings, under **Shader Packs...**.
-8. If there are dark squares on grass and water, close the game and set `"legacy_biome_blend_radius": 1` in `config/embeddium-options.json`.
-
-On a laptop with two graphics cards, choose the faster one for `javaw.exe` in the Windows graphics settings.
-
 ## Good to know
 
 - With shaders, entering a world takes about 5 seconds longer. The first visit to each planet after starting the game adds about as much.
 - The first launch after a 2P2Rcompat update can be slower still, while the graphics driver rebuilds the shaders. The next one is normal.
 - Space ores don't glow in the hand, only when placed.
+- Without shaders turned on, the shaders edition looks like the standard one.
 
 Something looks wrong? Open an [issue](https://github.com/Akitrex1as/2p2r-pack/issues/new/choose) with a screenshot and the name of the planet.

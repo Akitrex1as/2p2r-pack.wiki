@@ -26,6 +26,16 @@ python tools/refresh.py
 
 It recalculates the sums, adds new files and removes deleted ones. GitHub checks this by itself for every proposed change.
 
+## Two editions
+
+The pack has a standard and a [[shaders|Shaders]] edition. `pack.toml` + `index.toml` are the standard one, `pack-shaders.toml` + `index-shaders.toml` the shaders one. `tools/refresh.py` writes both lists from the same files:
+
+- Nothirium, Naughthirium, RenderLib, EntityCulling and their configs go only to the standard edition.
+- Demonica, `shaderpacks/`, `config/shaders.properties`, `config/embeddium-options.json` and the translations of the shader menus go only to the shaders edition.
+- A file that must differ between them lives in `shaders-edition/` with the same path. Right now that is one setting, "Frustum Culling" off in `config/Universal Tweaks - Bugfixes.cfg`; `refresh.py` makes that copy itself.
+
+Everything else is shared, so a change reaches both editions.
+
 ## When a change reaches the players
 
 As soon as it is in the `main` branch: on the next launch of the game. The owner updates the same files on the server separately.
