@@ -1,18 +1,19 @@
-Тут описано, як влаштована збірка 2P2R і як її змінювати. Про саму гру (планети, механізми, мобів) читай в [енциклопедії](https://akitrex1as.github.io/2p2r-wiki/).
+How the 2P2R pack is built and how to change it. For the game itself (planets, machines, mobs) read the [encyclopedia](https://akitrex1as.github.io/2p2r-wiki/) (in Ukrainian).
 
-## Що ти хочеш зробити?
+## What do you want to do?
 
-| Задача | Сторінка |
+| Task | Page |
 |---|---|
-| Зрозуміти, де що лежить | [[Як влаштована збірка]] |
-| Внести першу зміну | [[Перша зміна]] |
-| Змінити рецепт, здобич, досягнення | [[Рецепти та здобич]] |
-| Виправити текст або переклад | [[Тексти й переклади]] |
-| Змінити налаштування мода | [[Налаштування модів]] |
-| Запропонувати чи оновити мод | [[Додати або оновити мод]] |
-| Перевірити зміну перед надсиланням | [[Перевірка в грі]] |
-| Прийняти чужу зміну (для власника) | [[Прийняти зміну]] |
+| Understand where things are | [[How the pack works]] |
+| Make your first change | [[First change]] |
+| Change a recipe, loot or an advancement | [[Recipes and loot]] |
+| Correct a text or a translation | [[Texts and translations]] |
+| Change a mod's setting | [[Mod settings]] |
+| Suggest or update a mod | [[Add or update a mod]] |
+| Play with shaders | [[Shaders]] |
+| Check a change before sending it | [[Checking in the game]] |
+| Accept someone's change (for the owner) | [[Merging a change]] |
 
-Ракети, джетпак, руїни й виправлення чужих модів – це код мода. Вони в репозиторії [2p2rcompat](https://github.com/Akitrex1as/2p2rcompat), у нього [своя вікі](https://github.com/Akitrex1as/2p2rcompat/wiki).
+Missiles, the jetpack, ruins and fixes for other mods are the mod's code. They are in the [2p2rcompat](https://github.com/Akitrex1as/2p2rcompat) repository, which has [its own wiki](https://github.com/Akitrex1as/2p2rcompat/wiki).
 
-Збірка відкрита під ліцензією [MIT](https://github.com/Akitrex1as/2p2r-pack/blob/main/LICENSE): її можна змінювати й використовувати у своїх проєктах, зберігши ім'я автора. На моди й чужі картинки вона не діє, дивись [CREDITS](https://github.com/Akitrex1as/2p2r-pack/blob/main/CREDITS.md).
+The pack is open under the [MIT](https://github.com/Akitrex1as/2p2r-pack/blob/main/LICENSE) licence: you may change it and use it in your projects if you keep the author's name. The licence doesn't cover the mods and other people's pictures, see [CREDITS](https://github.com/Akitrex1as/2p2r-pack/blob/main/CREDITS.md).

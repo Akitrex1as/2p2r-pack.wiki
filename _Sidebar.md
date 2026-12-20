@@ -1,19 +1,20 @@
-**Збірка 2P2R**
+**2P2R pack**
 
-- [[Початок|Home]]
-- [[Як влаштована збірка]]
-- [[Перша зміна]]
+- [[Start|Home]]
+- [[How the pack works]]
+- [[First change]]
+- [[Shaders]]
 
-**Що змінювати**
+**What to change**
 
-- [[Рецепти та здобич]]
-- [[Тексти й переклади]]
-- [[Налаштування модів]]
-- [[Додати або оновити мод]]
+- [[Recipes and loot]]
+- [[Texts and translations]]
+- [[Mod settings]]
+- [[Add or update a mod]]
 
-**Надіслати**
+**Sending it**
 
-- [[Перевірка в грі]]
-- [[Прийняти зміну]]
+- [[Checking in the game]]
+- [[Merging a change]]
 
-[Вікі мода 2P2Rcompat](https://github.com/Akitrex1as/2p2rcompat/wiki)
+[2P2Rcompat mod wiki](https://github.com/Akitrex1as/2p2rcompat/wiki)
